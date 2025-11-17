@@ -109,7 +109,7 @@ A full-stack bug tracking application built with MongoDB, Express.js, React, and
   
 
   ## Project Structure
-
+```bash 
   Project Structure
 mern-bug-tracker/
 ├── client/                 # React frontend
@@ -131,3 +131,4 @@ mern-bug-tracker/
 │       └── integration/    # Integration tests
 ├── jest.config.js          # Jest configuration
 └── package.json            # Project dependencies
+```
